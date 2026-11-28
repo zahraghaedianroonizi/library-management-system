@@ -40,6 +40,9 @@ The application provides access to essential library information:
 
 ### 📊 Interactive Dashboard
 
+![Library Management System Dashboard](Screenshot%202026-11-28%20at%2018.38.06.png)
+
+
 A Streamlit-based dashboard presents important library metrics:
 
 | Metric | Description |
